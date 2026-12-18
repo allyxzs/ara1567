@@ -1,0 +1,45 @@
+{
+  "tracks": [
+    {
+      "id": "T1",
+      "title": "Midnight Groove",
+      "streams": 120000,
+      "ratePerStream": 0.004,
+      "syncFee": 0,
+      "masterSharePct": 80,
+      "registered": true,
+      "isrc": "BRXXX2600001",
+      "publisher": true,
+      "writers": [
+        {
+          "name": "Ana",
+          "sharePct": 60
+        },
+        {
+          "name": "Bruno",
+          "sharePct": 40
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "title": "Unfinished Splits",
+      "streams": 30000,
+      "ratePerStream": 0.0035,
+      "masterSharePct": 50,
+      "registered": false,
+      "isrc": "",
+      "publisher": false,
+      "writers": [
+        {
+          "name": "Ana",
+          "sharePct": 50
+        },
+        {
+          "name": "Caio",
+          "sharePct": 30
+        }
+      ]
+    }
+  ]
+}
