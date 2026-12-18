@@ -1,0 +1,10 @@
+#!/bin/sh
+# ARA 1567 Music Rights Notebook launcher: builds with Cargo when needed.
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$RAIZ/target/release/ara1567"
+if [ -x "$BIN" ] && [ -z "$(find "$RAIZ/src" -name '*.rs' -newer "$BIN" -print -quit)" ]; then
+  exec "$BIN" "$@"
+fi
+cd "$RAIZ"
+exec cargo run --release --quiet -- "$@"
